@@ -1,8 +1,5 @@
 ## Hi there 👋
 
-My name's Bohdan, and I'm a hobbyist developer!
-
-- 🔭 I’m currently working on leaning python
-- 🌱 I’m currently learning in school
-- 👯 I’m looking to collaborate on something in the future
-- 📫 How to reach me: write me on [🐦](https://x.com/resting_travelr)
+I have moved places.
+From now on, all development is going to happen on Bitbucket: https://bitbucket.org/therat4755
+Old repos: https://bitbucket.org/therat4755/workspace/projects/AIC
